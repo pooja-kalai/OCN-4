@@ -140,14 +140,12 @@ print("Channel spacings: 0.2, 0.8, 1.6 nm")
 ```
 
 ## table:
-<img width="1280" height="710" alt="image" src="https://github.com/user-attachments/assets/22c97ee6-85ec-4393-9c5f-14f56006fa1e" />
-<img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/86dc9f40-2214-4706-a397-c0150eaa4672" />
-<img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/b3416812-7fb6-4e8a-a415-460a9c36f84c" />
-
+<img width="1297" height="883" alt="image" src="https://github.com/user-attachments/assets/1d9bcb46-b5c8-4a1b-9bbd-956d9f733c43" />
 
 ## Output:
-<img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/5a7c5e4c-e5d6-4822-a996-abe868f7e15f" />
-
+<img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/86dc9f40-2214-4706-a397-c0150eaa4672" />
+<img width="691" height="393" alt="image" src="https://github.com/user-attachments/assets/b3416812-7fb6-4e8a-a415-460a9c36f84c" />
+<img width="567" height="455" alt="image" src="https://github.com/user-attachments/assets/49fd2db7-8a14-4fd3-881b-2f4d772e334f" />
 
 
 ## Result 
